@@ -1,0 +1,6 @@
+{
+  "name": "Kanso Objects — Product Catalog",
+  "description": "Curated everyday deskware, tabletop ceramics, and stationery objects with interactive price filtering, expandable specifications, and live theme customization.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
